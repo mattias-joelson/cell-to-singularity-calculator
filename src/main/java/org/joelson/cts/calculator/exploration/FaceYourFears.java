@@ -81,7 +81,10 @@ public class FaceYourFears {
                 .addUpgradeRequirement("Jinn")
 
                 .addEfficiencyUpgrade("Bigfoot", torches(1e18), 2)
-                .addUpgradeRequirement("Loch Ness Monster");
+                .addUpgradeRequirement("Loch Ness Monster")
+
+                .addEfficiencyUpgrade("Jimothy", torches(1e18), 2)
+                .addUpgradeRequirement("Bigfoot");
 
         builder.createGenerator("The Unfathomable", torches(5e7), torches(2_500))
 //                .addUpgradeRequirement("The Campfire")
@@ -132,6 +135,7 @@ public class FaceYourFears {
 //                "Bunyip",
 //                "Adze",
 //                "Crocotta",
+//                "Jimothy",
 
 //                "Baba Yaga",
 //                "Mermaid",

@@ -59,6 +59,7 @@ public class FaceYourFearsController {
 //                "Mothman",
 //                "Jersey Devil",
 //                "Bigfoot",
+//                "Jimothy",
 
 //                "Yacumama",
 //                "Raiju",
