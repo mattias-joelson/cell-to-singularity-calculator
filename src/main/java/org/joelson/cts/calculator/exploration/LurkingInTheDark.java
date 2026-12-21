@@ -45,19 +45,19 @@ public class LurkingInTheDark {
                 .addEfficiencyUpgrade("Sinking Detritus", amount(30_000), 3)
                 .addUpgradeRequirement("Whale Power")
 
-                .addEfficiencyUpgrade("Marine Snow", amount(4e9), 10_001)
+                .addEfficiencyUpgrade("Marine Snow", amount(4e9), 10_000)
                 .addGeneratorRequirement("Twilight Zone")
 
-                .addEfficiencyUpgrade("Snot Palace", amount(3e11), 51)
+                .addEfficiencyUpgrade("Snot Palace", amount(3e11), 50)
                 .addUpgradeRequirement("Marine Snow")
 
-                .addEfficiencyUpgrade("Nightly Migrations", amount(2e13), 1_001)
+                .addEfficiencyUpgrade("Nightly Migrations", amount(2e13), 1_000)
                 .addGeneratorRequirement("Midnight Zone")
 
-                .addEfficiencyUpgrade("Slow Living", amount(8e15), 41)
+                .addEfficiencyUpgrade("Slow Living", amount(8e15), 40)
                 .addGeneratorRequirement("Midnight Zone")
 
-                .addEfficiencyUpgrade("Whale Fall", amount(1.25e21), 100_001)
+                .addEfficiencyUpgrade("Whale Fall", amount(1.25e21), 100_000)
                 .addUpgradeRequirement("Benthic Desert")
 
                 .addEfficiencyUpgrade("Upwelling", amount(1.75e26), 3)
@@ -161,7 +161,7 @@ public class LurkingInTheDark {
 
                 .withUpgradeEffectBuilder()
                 .addEfficiencyEffect("Whale Fall", 4)
-                .addEfficiencyEffect("Upwelling", 10_001);
+                .addEfficiencyEffect("Upwelling", 10_000);
 
         builder.createGenerator("The Trenches", amount(1e22), amount(5e17))
                 .addUpgradeRequirement("Whale Fall")

@@ -30,7 +30,7 @@ public class MindMachines {
 
         builder.createGenerator("Artificial Intelligence", amount(10), 2, amount(1e8), 100 * 24 * 3600)
 
-                .addSpeedUpgrade("Future AI", amount(1.5e20), 50)
+                .addSpeedUpgrade("Future AI", amount(1.5e20), 49)
                 .addUpgradeRequirement("Mind Reading")
                 .addUpgradeRequirement("Tough Decisions")
 
@@ -249,12 +249,12 @@ public class MindMachines {
                 .addSpeedEffect("Brute Force", 0.5f)
                 .addSpeedEffect("Stochastic Parrot", 0.75f)
                 .addSpeedEffect("Games, Mastered", 9)
-                .addEfficiencyEffect("Expert Systems", 51)
+                .addEfficiencyEffect("Expert Systems", 50)
                 .addSpeedEffect("Context", 0.75f)
                 .addSpeedEffect("Black Box", 0.75f)
-                .addSpeedEffect("GPTs", 10)
-                .addSpeedEffect("Deep Learning", 10)
-                .addEfficiencyEffect("AI Evolved", 51)
+                .addSpeedEffect("GPTs", 9)
+                .addSpeedEffect("Deep Learning", 9)
+                .addEfficiencyEffect("AI Evolved", 50)
                 .addAutomatedEffect("Personal Assistants")
                 .addEfficiencyEffect("Customer Service", 2)
                 .addSpeedEffect("Therapists", 2)
@@ -270,10 +270,10 @@ public class MindMachines {
                 .addSpeedEffect("Weak Laws", 0.5f)
                 .addSpeedEffect("AI Workforce", 0.5f)
                 .addSpeedEffect("Cyberattacks and Warfare", 0.5f)
-                .addSpeedEffect("Statistical Forecasting", 10)
+                .addSpeedEffect("Statistical Forecasting", 9)
                 .addEfficiencyEffect("Smarter Systems", 6)
                 .addSpeedEffect("Scientific Discoveries", 11)
-                .addSpeedEffect("Mind Reading", 10)
+                .addSpeedEffect("Mind Reading", 9)
                 .addSpeedEffect("Machine Unlearning", 0.75f)
                 .addSpeedEffect("Red Teaming", 0.75f)
                 .addSpeedEffect("Tough Decisions", 2);

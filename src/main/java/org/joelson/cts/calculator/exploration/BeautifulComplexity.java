@@ -44,7 +44,7 @@ public class BeautifulComplexity {
                 .addEfficiencyUpgrade("Zero", real(750), 2)
                 .addGeneratorRequirement("Building Blocks")
 
-                .addEfficiencyUpgrade("Negatives", real(500_000), 81)
+                .addEfficiencyUpgrade("Negatives", real(500_000), 80)
                 .addUpgradeRequirement("Addition")
 
                 .addEfficiencyUpgrade("Integers", real(5e6), 3)
@@ -54,21 +54,21 @@ public class BeautifulComplexity {
                 .addEfficiencyUpgrade("Rationals", real(6e7), 3)
                 .addUpgradeRequirement("Integers")
 
-                .addEfficiencyUpgrade("Proofs", real(2e12), 5001)
+                .addEfficiencyUpgrade("Proofs", real(2e12), 5000)
                 .addGeneratorRequirement("Building Blocks")
                 .addUpgradeRequirement("Quadratic Formula")
 
-                .addEfficiencyUpgrade("Complex Numbers", real(1e17), 10_001)
+                .addEfficiencyUpgrade("Complex Numbers", real(1e17), 10_000)
                 .addUpgradeRequirement("i")
 
                 .addEfficiencyUpgrade("Irrationals", real(8e17), 6)
                 .addUpgradeRequirement("Rationals")
                 .addUpgradeRequirement("Complex Numbers")
 
-                .addEfficiencyUpgrade("Proof by Contradiction", imaginary(2e12), 2_500_001)
+                .addEfficiencyUpgrade("Proof by Contradiction", imaginary(2e12), 2_500_000)
                 .addUpgradeRequirement("Primes")
 
-                .addEfficiencyUpgrade("Proof by Induction", real(8e26), 501)
+                .addEfficiencyUpgrade("Proof by Induction", real(8e26), 500)
                 .addGeneratorRequirement("Discrete Math")
                 .addUpgradeRequirement("Linear Algebra")
 
@@ -78,19 +78,19 @@ public class BeautifulComplexity {
         builder.createGenerator("Arithmetic", real(1_500), real(5))
                 .addGeneratorRequirement("Building Blocks")
 
-                .addEfficiencyUpgrade("Addition", real(8_000), 5)
+                .addEfficiencyUpgrade("Addition", real(8_000), 9)
                 .addGeneratorRequirement("Arithmetic")
 
-                .addEfficiencyUpgrade("Fibonacci Sequence", real(40_000), 2.12358f)
+                .addEfficiencyUpgrade("Fibonacci Sequence", real(40_000), 1.12358f)
                 .addUpgradeRequirement("Addition")
 
-                .addEfficiencyUpgrade("Multiplication", real(1.5e7), 21)
+                .addEfficiencyUpgrade("Multiplication", real(1.5e7), 20)
                 .addUpgradeRequirement("Addition")
 
                 .addEfficiencyUpgrade("Factorials", real(1.5e8), 2)
                 .addUpgradeRequirement("Multiplication")
 
-                .addEfficiencyUpgrade("Exponentiation", real(8e9), 26)
+                .addEfficiencyUpgrade("Exponentiation", real(8e9), 25)
                 .addUpgradeRequirement("Multiplication")
                 .addUpgradeRequirement("Equations")
 
@@ -111,7 +111,7 @@ public class BeautifulComplexity {
                 .addUpgradeRequirement("Equations")
                 .addUpgradeRequirement("Exponentiation")
 
-                .addEfficiencyUpgrade("Preserving Equality", real(6e12), 11)
+                .addEfficiencyUpgrade("Preserving Equality", real(6e12), 10)
                 .addUpgradeRequirement("Equations")
                 .addUpgradeRequirement("Proofs")
 
@@ -122,7 +122,7 @@ public class BeautifulComplexity {
                 .addGeneratorRequirement("Algebra")
                 .addUpgradeRequirement("Preserving Equality")
 
-                .addEfficiencyUpgrade("i", real(2e16), 501)
+                .addEfficiencyUpgrade("i", real(2e16), 500)
                 .addUpgradeRequirement("Rationals")
                 .addUpgradeRequirement("Trigonometric Functions")
 
@@ -141,10 +141,10 @@ public class BeautifulComplexity {
                 .addUpgradeRequirement("Equations")
                 .addUpgradeRequirement("Exponentiation")
 
-                .addEfficiencyUpgrade("Voronoi Pattern", real(1.5e17), 75_001)
+                .addEfficiencyUpgrade("Voronoi Pattern", real(1.5e17), 75_000)
                 .addUpgradeRequirement("Four-Color Theorem")
 
-                .addEfficiencyUpgrade("Predator-Prey Model", real(5e19), 101)
+                .addEfficiencyUpgrade("Predator-Prey Model", real(5e19), 100)
                 .addUpgradeRequirement("Derivatives")
 
                 .addEfficiencyUpgrade("Integrals", real(1e20), 3.5f)
@@ -158,10 +158,10 @@ public class BeautifulComplexity {
                 .addEfficiencyUpgrade("Normal Distribution", real(1e21), 2)
                 .addUpgradeRequirement("Statistics")
 
-                .addEfficiencyUpgrade("Cryptography", real(5e22), 201)
+                .addEfficiencyUpgrade("Cryptography", real(5e22), 200)
                 .addUpgradeRequirement("Primes")
 
-                .addEfficiencyUpgrade("Arrow's Impossibility", real(1e29), 500_001)
+                .addEfficiencyUpgrade("Arrow's Impossibility", real(1e29), 500_000)
                 .addGeneratorRequirement("Discrete Math")
                 .addUpgradeRequirement("Proof by Induction");
 
@@ -171,10 +171,10 @@ public class BeautifulComplexity {
                 .addEfficiencyUpgrade("Area", real(1e14), 2)
                 .addGeneratorRequirement("Geometry")
 
-                .addEfficiencyUpgrade("Pythagorean Theorem", real(2.5e14), 4.45f)
+                .addEfficiencyUpgrade("Pythagorean Theorem", real(2.5e14), 3.45f)
                 .addGeneratorRequirement("Geometry")
 
-                .addEfficiencyUpgrade("Trigonometry", real(7.5e14), 2)
+                .addEfficiencyUpgrade("Trigonometry", real(7.5e14), 2.5f)
                 .addGeneratorRequirement("Geometry")
 
                 .addEfficiencyUpgrade("Trigonometric Functions", real(2e15), 2)
@@ -185,7 +185,7 @@ public class BeautifulComplexity {
                 .addGeneratorRequirement("Geometry")
                 .addUpgradeRequirement("Trigonometry")
 
-                .addEfficiencyUpgrade("Pi", real(2e18), 315.159f)
+                .addEfficiencyUpgrade("Pi", real(2e18), 314.159f)
                 .addGeneratorRequirement("Geometry")
                 .addUpgradeRequirement("Irrationals")
 
@@ -200,26 +200,26 @@ public class BeautifulComplexity {
         builder.createGenerator("Marvels and Mysteries", real(1e16), imaginary(1))
                 .addUpgradeRequirement("Complex Numbers")
 
-                .addEfficiencyUpgrade("Four-Color Theorem", imaginary(1_000), 5)
+                .addEfficiencyUpgrade("Four-Color Theorem", imaginary(1_000), 4)
                 .addGeneratorRequirement("Geometry")
                 .addGeneratorRequirement("Marvels and Mysteries")
 
-                .addEfficiencyUpgrade("Irrationalᴵʳʳᵃᵗᶦᵒⁿᵃˡ", real(1e18), 501)
+                .addEfficiencyUpgrade("Irrationalᴵʳʳᵃᵗᶦᵒⁿᵃˡ", real(1e18), 625)
                 .addUpgradeRequirement("Rationals")
                 .addUpgradeRequirement("Irrationals")
 
-                .addEfficiencyUpgrade("Fermat's Last Theorem", real(8e21), 501)
+                .addEfficiencyUpgrade("Fermat's Last Theorem", real(8e21), 700)
                 .addUpgradeRequirement("Pythagorean Theorem")
                 .addUpgradeRequirement("Number Theory")
 
-                .addEfficiencyUpgrade("Birthday Paradox", real(8e23), 3.3f)
+                .addEfficiencyUpgrade("Birthday Paradox", real(8e23), 2.3f)
                 .addUpgradeRequirement("Probability")
 
-                .addEfficiencyUpgrade("Twin Prime Conjecture", imaginary(5e13), 358)
+                .addEfficiencyUpgrade("Twin Prime Conjecture", imaginary(5e13), 357)
                 .addUpgradeRequirement("Primes")
                 .addUpgradeRequirement("Infinity")
 
-                .addEfficiencyUpgrade("Goldbach's Conjecture", real(8e30), 151)
+                .addEfficiencyUpgrade("Goldbach's Conjecture", real(8e30), 150)
                 .addUpgradeRequirement("Number Theory")
                 .addUpgradeRequirement("Primes")
                 .addUpgradeRequirement("Arrow's Impossibility")
@@ -231,28 +231,28 @@ public class BeautifulComplexity {
                 .addUpgradeRequirement("i")
                 .addUpgradeRequirement("Irrationals")
 
-                .addEfficiencyUpgrade("Limits", imaginary(3e8), 16)
+                .addEfficiencyUpgrade("Limits", imaginary(3e8), 20)
                 .addGeneratorRequirement("Calculus")
 
                 .addEfficiencyUpgrade("Derivatives", imaginary(2e9), 2)
                 .addUpgradeRequirement("Limits")
 
-                .addEfficiencyUpgrade("e", imaginary(6e9), 3.71828f)
+                .addEfficiencyUpgrade("e", imaginary(6e9), 2.71828f)
                 .addUpgradeRequirement("Irrationals")
                 .addUpgradeRequirement("Limits")
 
-                .addEfficiencyUpgrade("Infinity", real(8e24), 101)
+                .addEfficiencyUpgrade("Infinity", real(8e24), 100)
                 .addGeneratorRequirement("Calculus")
                 .addUpgradeRequirement("Probability")
 
                 .addEfficiencyUpgrade("Countable Infinity", imaginary(1.5e13), 5)
                 .addUpgradeRequirement("Infinity")
 
-                .addEfficiencyUpgrade("Uncountable Infinity", real(3e27), 101)
+                .addEfficiencyUpgrade("Uncountable Infinity", real(3e27), 100)
                 .addUpgradeRequirement("Countable Infinity")
                 .addUpgradeRequirement("Mobius Strip")
 
-                .addEfficiencyUpgrade("Complex Plane", imaginary(1.5e18), 1501)
+                .addEfficiencyUpgrade("Complex Plane", imaginary(1.5e18), 1500)
                 .addUpgradeRequirement("Trigonometric Functions")
                 .addUpgradeRequirement("Goldbach's Conjecture");
 
@@ -260,17 +260,17 @@ public class BeautifulComplexity {
                 .addUpgradeRequirement("Variables")
                 .addUpgradeRequirement("Statistics")
 
-                .addEfficiencyUpgrade("Number Theory", real(2e21), 16)
+                .addEfficiencyUpgrade("Number Theory", real(2e21), 24)
                 .addGeneratorRequirement("Discrete Math")
 
-                .addEfficiencyUpgrade("Primes", imaginary(5e11), 3.35711f)
+                .addEfficiencyUpgrade("Primes", imaginary(5e11), 2.35711f)
                 .addUpgradeRequirement("Number Theory")
 
-                .addEfficiencyUpgrade("Probability", real(3e23), 13)
+                .addEfficiencyUpgrade("Probability", real(3e23), 12)
                 .addGeneratorRequirement("Discrete Math")
                 .addUpgradeRequirement("Primes")
 
-                .addEfficiencyUpgrade("Game Theory", imaginary(2e16), 3_001)
+                .addEfficiencyUpgrade("Game Theory", imaginary(2e16), 3_000)
                 .addGeneratorRequirement("Discrete Math")
                 .addUpgradeRequirement("Proof by Induction");
 
