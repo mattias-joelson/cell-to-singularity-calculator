@@ -55,7 +55,7 @@ public class ThreatOfInfection {
                 .addGeneratorRequirement("Human Life")
                 .addUpgradeRequirement("The Blue Death")
 
-                .addEfficiencyUpgrade("Fever", immunity(1e27), 26)
+                .addEfficiencyUpgrade("Fever", immunity(1e27), 25)
                 .addGeneratorRequirement("Human Life")
                 .addUpgradeRequirement("Spanish Flu")
 
@@ -69,16 +69,17 @@ public class ThreatOfInfection {
                 .addEfficiencyUpgrade("Four Humors", contagions(2e6), 3.5f)
                 .addUpgradeRequirement("Plague of Justinian")
 
+
                 .addEfficiencyUpgrade("Fighting the Onryō", contagions(1e8), 6)
                 .addUpgradeRequirement("Japanese Smallpox")
 
-                .addEfficiencyUpgrade("Quarantines", contagions(2e10), 11)
+                .addEfficiencyUpgrade("Quarantines", contagions(2e10), 10)
                 .addUpgradeRequirement("The Black Death")
 
-                .addEfficiencyUpgrade("Quinine", contagions(1e14), 501)
+                .addEfficiencyUpgrade("Quinine", contagions(1e14), 500)
                 .addGeneratorRequirement("Malaria")
 
-                .addEfficiencyUpgrade("Herbs and Rituals", contagions(3e17), 51)
+                .addEfficiencyUpgrade("Herbs and Rituals", contagions(3e17), 50)
                 .addUpgradeRequirement("Aztec Epidemic")
 
                 .addEfficiencyUpgrade("Plague Doctors", contagions(2e19), 4)
@@ -88,36 +89,36 @@ public class ThreatOfInfection {
                 .addEfficiencyUpgrade("Preservation", contagions(3e19), 5)
                 .addUpgradeRequirement("Cocoliztli")
 
-                .addEfficiencyUpgrade("Scientific Survey", contagions(6e22), 201)
+                .addEfficiencyUpgrade("Scientific Survey", contagions(6e22), 200)
                 .addUpgradeRequirement("Summer in Philadelphia")
 
-                .addEfficiencyUpgrade("Germ Theory", contagions(7e25), 31)
+                .addEfficiencyUpgrade("Germ Theory", contagions(7e25), 30)
                 .addUpgradeRequirement("Urban Epidemic")
 
-                .addEfficiencyUpgrade("Sanitation", contagions(7e28), 16)
+                .addEfficiencyUpgrade("Sanitation", contagions(7e28), 15)
                 .addUpgradeRequirement("The Blue Death")
 
-                .addEfficiencyUpgrade("Burning it Down", contagions(1e33), 41)
+                .addEfficiencyUpgrade("Burning it Down", contagions(1e33), 40)
                 .addUpgradeRequirement("Third Plague Epidemic")
 
-                .addEfficiencyUpgrade("Vaccines", contagions(1e35), 31)
+                .addEfficiencyUpgrade("Vaccines", contagions(1e35), 30)
                 .addUpgradeRequirement("The New York Epidemic")
 
-                .addEfficiencyUpgrade("Masking", contagions(1e38), 26)
+                .addEfficiencyUpgrade("Masking", contagions(1e38), 25)
                 .addUpgradeRequirement("Spanish Flu")
 
-                .addEfficiencyUpgrade("Extreme Hygiene", contagions(8e40), 11)
+                .addEfficiencyUpgrade("Extreme Hygiene", contagions(8e40), 10)
                 .addUpgradeRequirement("Russian Outbreak")
 
-                .addEfficiencyUpgrade("Antibiotics", contagions(1e42), 51)
+                .addEfficiencyUpgrade("Antibiotics", contagions(1e42), 50)
                 .addUpgradeRequirement("Questions of Morality")
                 .addUpgradeRequirement("1918-1922")
 
-                .addEfficiencyUpgrade("Prevention", contagions(3e45), 71)
+                .addEfficiencyUpgrade("Prevention", contagions(3e45), 70)
                 .addUpgradeRequirement("1494-1928")
                 .addUpgradeRequirement("Silent Government")
 
-                .addEfficiencyUpgrade("Medical Technology", contagions(4e48), 101)
+                .addEfficiencyUpgrade("Medical Technology", contagions(4e48), 100)
                 .addUpgradeRequirement("Covid-19")
 
                 .addEfficiencyUpgrade("2020-Present", immunity(1e36), 2)
@@ -129,7 +130,7 @@ public class ThreatOfInfection {
                 .addEfficiencyUpgrade("Antoine Plague", contagions(300), 4)
                 .addGeneratorRequirement("Smallpox")
 
-                .addEfficiencyUpgrade("Japanese Smallpox", contagions(4e7), 51)
+                .addEfficiencyUpgrade("Japanese Smallpox", contagions(4e7), 50)
                 .addGeneratorRequirement("Smallpox")
                 .addUpgradeRequirement("Four Humors")
 
@@ -143,7 +144,7 @@ public class ThreatOfInfection {
                 .addEfficiencyUpgrade("Bacteria", contagions(200_000), 1)
                 .addUpgradeRequirement("AD 165-180")
 
-                .addEfficiencyUpgrade("735-737", immunity(3e7), 11)
+                .addEfficiencyUpgrade("735-737", immunity(3e7), 10)
                 .addUpgradeRequirement("Fighting the Onryō")
 
                 .addEfficiencyUpgrade("1520", immunity(2e14), 6)
@@ -155,7 +156,7 @@ public class ThreatOfInfection {
                 .addEfficiencyUpgrade("Plague of Justinian", contagions(500_000), 3)
                 .addGeneratorRequirement("Plague")
 
-                .addEfficiencyUpgrade("The Black Death", contagions(8e9), 41)
+                .addEfficiencyUpgrade("The Black Death", contagions(8e9), 40)
                 .addGeneratorRequirement("Plague")
                 .addUpgradeRequirement("Fighting the Onryō")
 
@@ -166,18 +167,18 @@ public class ThreatOfInfection {
                 .addEfficiencyUpgrade("AD 541-549", immunity(2e6), 5)
                 .addUpgradeRequirement("Four Humors")
 
-                .addEfficiencyUpgrade("1346-1353", immunity(4e9), 21)
+                .addEfficiencyUpgrade("1346-1353", immunity(4e9), 20)
                 .addUpgradeRequirement("Quarantines")
                 .addUpgradeRequirement("Lymphatic System")
 
-                .addEfficiencyUpgrade("1900", immunity(1.5e24), 21)
+                .addEfficiencyUpgrade("1900", immunity(1.5e24), 20)
                 .addUpgradeRequirement("Burning it Down");
 
         builder.createGenerator("Syphilis", contagions(2e11), contagions(1e8))
                 .addUpgradeRequirement("Bacteria")
                 .addUpgradeRequirement("Quarantines")
 
-                .addEfficiencyUpgrade("Questions of Morality", contagions(1e12), 11)
+                .addEfficiencyUpgrade("Questions of Morality", contagions(1e12), 10)
                 .addGeneratorRequirement("Syphilis")
 
                 .addEfficiencyUpgrade("Parasites and Protists", contagions(1e13), 1)
@@ -189,18 +190,18 @@ public class ThreatOfInfection {
         builder.createGenerator("Malaria", contagions(5e12), contagions(1e10))
                 .addUpgradeRequirement("Parasites and Protists")
 
-                .addEfficiencyUpgrade("1486 - Present", immunity(1e13), 101)
+                .addEfficiencyUpgrade("1486 - Present", immunity(1e13), 100)
                 .addUpgradeRequirement("Quinine");
 
         builder.createGenerator("Salmonella", contagions(2e17), contagions(2e13))
                 .addUpgradeRequirement("Bacteria")
                 .addUpgradeRequirement("Herbs and Rituals")
 
-                .addEfficiencyUpgrade("Cocoliztli", contagions(3e18), 26)
+                .addEfficiencyUpgrade("Cocoliztli", contagions(3e18), 25)
                 .addGeneratorRequirement("Salmonella")
                 .addUpgradeRequirement("1520")
 
-                .addEfficiencyUpgrade("1546-1576", immunity(3e16), 21)
+                .addEfficiencyUpgrade("1545-1576", immunity(3e16), 20)
                 .addUpgradeRequirement("Preservation");
 
         builder.createGenerator("Yellow Fever", contagions(4e20), contagions(2.5e17))
@@ -211,7 +212,7 @@ public class ThreatOfInfection {
                 .addGeneratorRequirement("Yellow Fever")
                 .addUpgradeRequirement("1486 - Present")
 
-                .addEfficiencyUpgrade("1793-1794", immunity(5e18), 21)
+                .addEfficiencyUpgrade("1793-1794", immunity(5e18), 20)
                 .addUpgradeRequirement("Scientific Survey");
 
         builder.createGenerator("Tuberculosis", contagions(1e24), contagions(4e20))
@@ -221,7 +222,7 @@ public class ThreatOfInfection {
                 .addEfficiencyUpgrade("Urban Epidemic", contagions(2e25), 3)
                 .addGeneratorRequirement("Tuberculosis")
 
-                .addEfficiencyUpgrade("1800-1922", immunity(1.5e20), 26)
+                .addEfficiencyUpgrade("1800-1922", immunity(1.5e20), 25)
                 .addUpgradeRequirement("Germ Theory");
 
         builder.createGenerator("Cholera", contagions(4e27), contagions(1e24))
@@ -231,7 +232,7 @@ public class ThreatOfInfection {
                 .addEfficiencyUpgrade("The Blue Death", contagions(1e28), 5)
                 .addGeneratorRequirement("Cholera")
 
-                .addEfficiencyUpgrade("1817-1860", immunity(3e22), 21)
+                .addEfficiencyUpgrade("1817-1860", immunity(3e22), 20)
                 .addUpgradeRequirement("Sanitation")
                 .addUpgradeRequirement("Gut Bacteria");
 
@@ -242,17 +243,17 @@ public class ThreatOfInfection {
                 .addEfficiencyUpgrade("The New York Epidemic", contagions(8e33), 7)
                 .addGeneratorRequirement("Polio")
 
-                .addEfficiencyUpgrade("1916", immunity(6e25), 21)
+                .addEfficiencyUpgrade("1916", immunity(6e25), 20)
                 .addUpgradeRequirement("Vaccines");
 
         builder.createGenerator("Influenza", contagions(2e36), contagions(3e32))
                 .addUpgradeRequirement("Viruses")
                 .addUpgradeRequirement("Vaccines")
 
-                .addEfficiencyUpgrade("Spanish Flu", contagions(1e37), 11)
+                .addEfficiencyUpgrade("Spanish Flu", contagions(1e37), 10)
                 .addGeneratorRequirement("Influenza")
 
-                .addEfficiencyUpgrade("1918-1920", immunity(4e28), 16)
+                .addEfficiencyUpgrade("1918-1920", immunity(4e28), 15)
                 .addUpgradeRequirement("Fever");
 
         builder.createGenerator("Typhus", contagions(2e39), contagions(4e35))
@@ -262,17 +263,17 @@ public class ThreatOfInfection {
                 .addEfficiencyUpgrade("Russian Outbreak", contagions(1e40), 4)
                 .addGeneratorRequirement("Typhus")
 
-                .addEfficiencyUpgrade("1918-1922", immunity(4e29), 21)
+                .addEfficiencyUpgrade("1918-1922", immunity(4e29), 20)
                 .addUpgradeRequirement("Extreme Hygiene");
 
         builder.createGenerator("HIV", contagions(1e43), contagions(7e38))
                 .addUpgradeRequirement("Viruses")
                 .addUpgradeRequirement("Antibiotics")
 
-                .addEfficiencyUpgrade("Silent Government", contagions(5e44), 26)
+                .addEfficiencyUpgrade("Silent Government", contagions(5e44), 25)
                 .addGeneratorRequirement("HIV")
 
-                .addEfficiencyUpgrade("1981-1988", immunity(9e33), 41)
+                .addEfficiencyUpgrade("1981-1988", immunity(9e33), 40)
                 .addUpgradeRequirement("Antibodies")
                 .addUpgradeRequirement("Prevention");
 
@@ -365,7 +366,7 @@ public class ThreatOfInfection {
 //                "1486 - Present", // immunity
 
 //                "Cocoliztli",
-//                "1546-1576", // immunity
+//                "1545-1576", // immunity
 
 //                "Summer in Philadelphia",
 //                "1793-1794", // immunity
